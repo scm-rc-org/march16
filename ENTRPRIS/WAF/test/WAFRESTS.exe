@@ -1,4 +1,4 @@
-       PROCESS DYN OPT(FULL) TRUNC(OPT)                                         
+       PROCESS DYN OPT(FULL) TRUNC(OPT)      TTTTESSSTT                         
       *                                                                         
        IDENTIFICATION DIVISION.                                                 
        PROGRAM-ID.    WAFRESTS.                                                 
